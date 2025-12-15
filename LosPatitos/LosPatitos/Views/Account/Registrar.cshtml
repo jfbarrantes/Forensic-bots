@@ -1,0 +1,29 @@
+﻿@model LosPatitos.Models.RegisterViewModel
+
+<h2>Registro</h2>
+
+<form asp-action="Registrar" method="post">
+    <div class="form-group">
+        <label>Correo</label>
+        <input asp-for="Correo" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Contraseña</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Rol</label>
+        <select asp-for="Rol" class="form-control">
+            <option value="Administrador">Administrador</option>
+            <option value="Cajero">Cajero</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-success">Registrar</button>
+</form>
+
+<hr />
+
+<p>
+    ¿Ya tienes una cuenta?
+    <a asp-controller="Account" asp-action="Login">Iniciar sesion</a>
+</p>

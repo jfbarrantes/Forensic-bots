@@ -1,0 +1,70 @@
+﻿@model List<LosPatitos.Models.Sinpe>
+
+<h2>Pagos del SINPE de la Caja @ViewBag.IDCaja</h2>
+
+@if (TempData["Exito"] != null)
+{
+    <div class="alert alert-success">@TempData["Exito"]</div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Fecha</th>
+            <th>Teléfono de origen</th>
+            <th>Nombre del origen</th>
+            <th>Teléfono de destino</th>
+            <th>Nombre de destino</th>
+            <th>Monto</th>
+            <th>Descripción</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var pago in Model)
+        {
+            <tr>
+                <td>@pago.Fecha.ToString("g")</td>
+                <td>@pago.TelefonoOrigen</td>
+                <td>@pago.NombreOrigen</td>
+                <td>@pago.TelefonoDestino</td>
+                <td>@pago.NombreDestinatario</td>
+                <td>@pago.Monto.ToString("C")</td>
+                <td>@pago.Descripcion</td>
+                <td>
+                    @if (pago.Estado)
+                    {
+                        <span class="badge bg-success">Sincronizado</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">No sincronizado</span>
+                    }
+                </td>
+                <td>
+                    @if(!pago.Estado)
+                    {
+                        <form asp-action="SincronizarSINPE" method="post">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="idSinpe" value="@pago.ID" />
+                            <input type="hidden" name="idCaja" value="@ViewBag.IDCaja" />
+                            <button type="submit" class="btn btn-sm btn-primary">Sincronizar</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <span class="text-muted">-</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-controller="Caja" asp-action="Index" class="btn btn-secondary">Volver a la lista</a>

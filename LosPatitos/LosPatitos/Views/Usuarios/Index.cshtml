@@ -1,0 +1,37 @@
+﻿@model IEnumerable<LosPatitos.Models.Usuario>
+
+<h2>Usuarios</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">Nuevo usuario</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Identificación</th>
+            <th>Correo</th>
+            <th>Registro</th>
+            <th>Modificación</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.Nombres</td>
+                <td>@u.PrimerApellido @u.SegundoApellido</td>
+                <td>@u.Identificacion</td>
+                <td>@u.Correo</td>
+                <td>@u.Registro.ToShortDateString()</td>
+                <td>@u.Modificacion?.ToShortDateString()</td>
+                <td>@(u.Estado ? "Activo" : "Inactivo")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@u.IDUsuario" class="btn btn-sm btn-warning">Editar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,26 @@
+﻿@model LosPatitos.Models.ConfiguracionComercioCreateViewModel
+
+<h2>Registrar la configuración de comercio</h2>
+
+<form asp-action="Crear" method="post">
+    <div class="form-group">
+        <label>Comercio</label>
+        <select asp-for="IDComercio" class="form-control" asp-items="ViewBag.Comercios">
+            
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Tipo de configuración</label>
+        <select asp-for="TipoConfiguracion" class="form-control" asp-items="Html.GetEnumSelectList<TipoConfiguracion>()">
+
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Comisión</label>
+        <input asp-for="Comision" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Registrar</button>
+</form>

@@ -1,0 +1,21 @@
+﻿@model LosPatitos.Models.UsuarioCrearViewModel
+
+<h2>Registrar usuario</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-2">
+        <label>Comercio</label>
+        <select asp-for="IDComercio" class="form-control" asp-items="@(new SelectList(ViewBag.Comercios, "IDComercio","Nombre"))">
+
+        </select>
+    </div>
+
+    <input asp-for="Nombres" class="form-control mb-2" placeholder="Nombres" />
+    <input asp-for="PrimerApellido" class="form-control mb-2" placeholder="Primer apellido" />
+    <input asp-for="SegundoApellido" class="form-control mb-2" placeholder="Segundo apellido" />
+    <input asp-for="Identificacion" class="form-control mb-2" placeholder="Identificación" />
+    <input asp-for="Correo" class="form-control mb-2" placeholder="Correo" />
+
+    <button type="submit" class="btn btn-success">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

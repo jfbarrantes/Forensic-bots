@@ -1,0 +1,46 @@
+﻿@model IEnumerable<LosPatitos.Models.Comercio>
+
+<h2>Lista de los comercios</h2>
+
+<a href="@Url.Action("Crear","Comercios")" class="btn btn-success mb-3">Nuevo comercio</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Identificación</th>
+            <th>Tipo de identificación</th>
+            <th>Nombre</th>
+            <th>Tipo de comercio</th>
+            <th>Teléfono</th>
+            <th>Correo electrónico</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var comercio in Model)
+        {
+            <tr>
+                <td>@comercio.Identificacion</td>
+                <td>@comercio.TipoIdentificacion</td>
+                <td>@comercio.Nombre</td>
+                <td>@comercio.TipoComercio</td>
+                <td>@comercio.Telefono</td>
+                <td>@comercio.Correo</td>
+                <td>@comercio.Estado</td>
+                <td>
+                    <a href="@Url.Action("Editar","Comercios", new { id = comercio.IDComercio})" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="@Url.Action("Detalles", "Comercios", new { id = comercio.IDComercio })" class="btn btn-sm btn-info">Detalle</a>
+                    <a href="@Url.Action("Index", "Caja", new { idComercio = comercio.IDComercio })" class="btn btn-sm btn-warning">Cajas</a>
+                    <a href="@Url.Action("Index", "Bitacora", new { idComercio = comercio.IDComercio })" class="btn btn-sm btn-secondary">Bitácora</a>
+                    <a href="@Url.Action("Eliminar", "Comercios", new { id = comercio.IDComercio })" class="btn btn-sm btn-success">Eliminar</a>
+                    <a href="@Url.Action("Registrar", "Sinpe", new { idComercio = comercio.IDComercio })" class="btn btn-sm btn-success">Pagos SINPE</a>
+                    <a asp-controller="ConfiguracionComercio"
+                        asp-action="Index"
+                        class="btn btn-sm btn-secondary">
+                        Configuración del comercio</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

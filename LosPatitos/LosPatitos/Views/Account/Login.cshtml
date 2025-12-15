@@ -1,0 +1,23 @@
+﻿@model LosPatitos.Models.LoginViewModel
+
+<h2>Login</h2>
+
+<form asp-action="Login" method="post">
+    <div class="form-group">
+        <label>Correo</label>
+        <input asp-for="Correo" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Contraseña</label>
+        <input asp-for="Password" type="password" class="form-control" />
+
+    </div>
+    <button type="submit" class="btn btn-primary">Login</button>
+</form>
+
+<hr />
+
+<p>
+    ¿No tienes una cuenta? Ven y crea una
+    <a asp-controller="Account" asp-action="Registrar">Registrar</a>
+</p>

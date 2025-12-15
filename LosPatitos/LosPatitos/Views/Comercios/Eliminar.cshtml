@@ -1,0 +1,18 @@
+﻿@model LosPatitos.Models.ComercioEditViewModel
+
+<h2>Eliminar el comercio</h2>
+
+<h4>¿Seguro de querer eliminar el comercio?</h4>
+
+<div>
+    <h5>@Model.Nombre</h5>
+    <p>Identificación: @Model.Identificacion</p>
+    <p>Correo: @Model.Correo</p>
+    <p>Teléfono: @Model.Telefono</p>
+</div>
+
+<form asp-action="Eliminar" method="post">
+    <input type="hidden" asp-for="IDComercio" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

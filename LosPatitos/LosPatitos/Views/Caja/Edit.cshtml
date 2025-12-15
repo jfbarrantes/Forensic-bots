@@ -1,0 +1,41 @@
+﻿@model LosPatitos.Models.Caja
+
+<h2>Editar la caja</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="IDCaja" />
+    <input type="hidden" asp-for="IDComercio" />
+
+    <div class="form-group mb-2">
+        <label asp-for="Nombre"></label>
+        <input asp-for="Nombre" class="form-control" />
+        <span asp-validation-for="Nombre" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="Descripcion"></label>
+        <input asp-for="Descripcion" class="form-control" />
+        <span asp-validation-for="Descripcion" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="TelefonoSINPE"></label>
+        <input asp-for="TelefonoSINPE" class="form-control" />
+        <span asp-validation-for="TelefonoSINPE" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="Estado"></label>
+        <select asp-for="Estado" class="form-control">
+            <option value="true">Activo</option>
+            <option value="false">Inactivo</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Guardar cambios</button>
+    <a asp-action="Index" asp-route-idComercio="@Model.IDComercio" class="btn btn-secondary">Cancelar</a>
+</form>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

@@ -1,0 +1,41 @@
+﻿@model LosPatitos.Models.Comercio
+
+<h2>Detalles del comercio</h2>
+
+<div class="card">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Identificación</dt>
+            <dd class="col-sm-9">@Model.Identificacion</dd>
+
+            <dt class="col-sm-3">Tipo de identificación</dt>
+            <dd class="col-sm-9">@Model.TipoIdentificacion</dd>
+            
+            <dt class="col-sm-3">Nombre</dt>
+            <dd class="col-sm-9">@Model.Nombre</dd>
+
+            <dt class="col-sm-3">Tipo de comercio</dt>
+            <dd class="col-sm-9">@Model.TipoComercio</dd>
+
+            <dt class="col-sm-3">Teléfono</dt>
+            <dd class="col-sm-9">@Model.Telefono</dd>
+
+            <dt class="col-sm-3">Correo electrónico</dt>
+            <dd class="col-sm-9">@Model.Correo</dd>
+
+            <dt class="col-sm-3">Dirreción</dt>
+            <dd class="col-sm-9">@Model.Direccion</dd>
+
+            <dt class="col-sm-3">Fecha del registro</dt>
+            <dd class="col-sm-9">@Model.Registro.ToString("g")</dd>
+
+            <dt class="col-sm-3">Fecha de la modificación</dt>
+            <dd class="col-sm-9">@Model.Modificacion?.ToString("g") ?? "No modificado"</dd>
+
+            <dt class="col-sm-3">Estado</dt>
+            <dd class="col-sm-9">@(Model.Estado == EstadoComercio.Actio ? "Activo" : "Inactivo")</dd>
+        </dl>
+
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+</div>

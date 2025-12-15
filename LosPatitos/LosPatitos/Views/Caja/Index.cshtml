@@ -1,0 +1,45 @@
+﻿@model List<LosPatitos.Models.Caja>
+
+@{
+    ViewBag.Title = "Cajas de comercio";
+    int idComercio = ViewBag.IDComercio;
+}
+
+<h2>Cajas del comercio</h2>
+
+<a asp-action="Crear" asp-route-idComercio="@idComercio" class="btn btn-primary mb-3">Nueva caja</a>
+
+<a asp-controller="Comercios" asp-action="Index" class="btn btn-secondary mb-3 ms-2">
+    Regresar a comercios
+</a>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Teléfono</th>
+            <th>Fecha de registro</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var caja in Model)
+        {
+            <tr>
+                <td>@caja.Nombre</td>
+                <td>@(caja.Descripcion?.Length > 10 ? caja.Descripcion.Substring(0, 10) + "..." : caja.Descripcion)</td>
+                <td>@caja.TelefonoSINPE</td>
+                <td>@(caja.Registro.HasValue? caja.Registro.Value.ToString("g") : "")</td>
+                <td>@(caja.Estado == true ? "Activo" : "Inactivo")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@caja.IDCaja" class="btn btn-sm btn-warning">Editar</a>
+                    <a asp-controller="Sinpe" asp-action="verSINPE" asp-route-idCaja="@caja.IDCaja" class="btn btn-sm btn-info">Ver SINPE</a>
+                    <form asp-action="Eliminar" asp-route-id="@caja.IDCaja" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('¿Seguro que desea eliminar esta caja?');">Eliminar</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

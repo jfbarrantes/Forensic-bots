@@ -1,0 +1,37 @@
+﻿@model IEnumerable<LosPatitos.Models.BitacoraEvento>
+
+@{
+    ViewData["Title"] = "Bitácora de los eventos";
+}
+
+<h2>Bitácora de los eventos</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>TablaEvento</th>
+            <th>TipoEvento</th>
+            <th>FechaEvento</th>
+            <th>DescripcionEventos</th>
+            <th>StackTrace</th>
+            <th>DatosAnteriores</th>
+            <th>DatosPosteriores</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var evento in Model)
+        {
+            <tr>
+                <td>@evento.ID</td>
+                <td>@evento.TablaEvento</td>
+                <td>@evento.TipoEvento</td>
+                <td>@evento.FechaEvento.ToString("g")</td>
+                <td>@evento.DescripcionEvento</td>
+                <td>@evento.StackTrace</td>
+                <td>@evento.DatosAnteriores</td>
+                <td>@evento.DatosPosteriores</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,539 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\views\\reportesmensuales\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\views\\reportesmensuales\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\views\\sinpe\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\views\\sinpe\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\views\\sinpe\\versinpe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\views\\sinpe\\versinpe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\service\\iconfiguracioncomercioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\service\\iconfiguracioncomercioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\service\\cajaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\service\\cajaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\service\\comercioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\service\\comercioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\models\\apisincronizarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\models\\apisincronizarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\models\\apirecibirsinperequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\models\\apirecibirsinperequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\models\\apiloginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\models\\apiloginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\migrations\\20251214230831_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\migrations\\20251214230831_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|c:\\users\\fabian.!\\desktop\\lospatitos\\lospatitos\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9024866A-7964-457B-ADD8-2235655EE1F6}|LosPatitos\\LosPatitos.csproj|solutionrelative:lospatitos\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "LosPatitos\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "LosPatitos\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-15T05:11:13.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "LosPatitos\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\appsettings.Development.json",
+              "RelativeToolTip": "LosPatitos\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T05:10:58.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\ReportesMensuales\\Index.cshtml",
+              "RelativeDocumentMoniker": "LosPatitos\\Views\\ReportesMensuales\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\ReportesMensuales\\Index.cshtml",
+              "RelativeToolTip": "LosPatitos\\Views\\ReportesMensuales\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:09:25.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Program.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Program.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Program.cs",
+              "RelativeToolTip": "LosPatitos\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:08:05.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\Sinpe\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "LosPatitos\\Views\\Sinpe\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\Sinpe\\Registrar.cshtml",
+              "RelativeToolTip": "LosPatitos\\Views\\Sinpe\\Registrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:06:28.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "verSINPE.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\Sinpe\\verSINPE.cshtml",
+              "RelativeDocumentMoniker": "LosPatitos\\Views\\Sinpe\\verSINPE.cshtml",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\Sinpe\\verSINPE.cshtml",
+              "RelativeToolTip": "LosPatitos\\Views\\Sinpe\\verSINPE.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:06:27.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LosPatitos\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "LosPatitos\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:05:46.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IConfiguracionComercioService.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Service\\IConfiguracionComercioService.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Service\\IConfiguracionComercioService.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Service\\IConfiguracionComercioService.cs",
+              "RelativeToolTip": "LosPatitos\\Service\\IConfiguracionComercioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:41.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CajaService.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Service\\CajaService.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Service\\CajaService.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Service\\CajaService.cs",
+              "RelativeToolTip": "LosPatitos\\Service\\CajaService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:35.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ComercioService.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Service\\ComercioService.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Service\\ComercioService.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Service\\ComercioService.cs",
+              "RelativeToolTip": "LosPatitos\\Service\\ComercioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:33.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiSincronizarRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiSincronizarRequest.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Models\\ApiSincronizarRequest.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiSincronizarRequest.cs",
+              "RelativeToolTip": "LosPatitos\\Models\\ApiSincronizarRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:28.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "LosPatitos\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:27.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiRecibirSinpeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiRecibirSinpeRequest.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Models\\ApiRecibirSinpeRequest.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiRecibirSinpeRequest.cs",
+              "RelativeToolTip": "LosPatitos\\Models\\ApiRecibirSinpeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:26.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApiLoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiLoginViewModel.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Models\\ApiLoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Models\\ApiLoginViewModel.cs",
+              "RelativeToolTip": "LosPatitos\\Models\\ApiLoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:23.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:155:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:156:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:159:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "LosPatitos\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:16.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251214230831_initialcreate.cs",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Migrations\\20251214230831_initialcreate.cs",
+              "RelativeDocumentMoniker": "LosPatitos\\Migrations\\20251214230831_initialcreate.cs",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Migrations\\20251214230831_initialcreate.cs",
+              "RelativeToolTip": "LosPatitos\\Migrations\\20251214230831_initialcreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:05:15.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LosPatitos\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Fabian.!\\Desktop\\LosPatitos\\LosPatitos\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LosPatitos\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T05:05:03.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

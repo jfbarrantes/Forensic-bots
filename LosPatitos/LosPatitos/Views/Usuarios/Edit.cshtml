@@ -1,0 +1,21 @@
+﻿@model LosPatitos.Models.UsuarioEditViewModel
+
+<h2>Editar el usuario</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="IDUsuario" />
+    
+    <input asp-for="Nombres" class="form-control mb-2" />
+    <input asp-for="PrimerApellido" class="form-control mb-2" />
+    <input asp-for="SegundoApellido" class="form-control mb-2" />
+    <input asp-for="Identificacion" class="form-control mb-2" />
+    <input asp-for="Correo" class="form-control mb-2" />
+
+    <div class="form-check mb-2">
+        <input asp-for="Estado" class="form-check-input" />
+        <label class="form-check-label">Activo</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Actualizar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

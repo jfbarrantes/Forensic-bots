@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json~RF1044b1ed.TMP" />
+    <None Remove="Controllers\CajasController.cs~RF4e54a58.TMP" />
+    <None Remove="Models\BitacoraEvento.cs~RF579c91d.TMP" />
+    <None Remove="Models\BitacoraEvento.cs~RF948abdb.TMP" />
+    <None Remove="Models\Caja.cs~RF4e34457.TMP" />
+    <None Remove="Models\ConfiguracionComercioCreateViewModel.cs~RFf7d456f.TMP" />
+    <None Remove="Models\ConfiguracionComercioEditViewModel.cs~RFf971671.TMP" />
+    <None Remove="Models\RegisterViewModel.cs~RF104a56cf.TMP" />
+    <None Remove="Models\ReporteMensualListaViewModel.cs~RFfb637be.TMP" />
+    <None Remove="Models\SinpeListaViewModel.cs~RF101722d7.TMP" />
+    <None Remove="Service\CajaService.cs~RF4d0d326.TMP" />
+    <None Remove="Service\IBitacoraService.cs~RF587d416.TMP" />
+    <None Remove="Service\ICajaService.cs~RF10189293.TMP" />
+    <None Remove="Service\IComercioService.cs~RF4a22c95.TMP" />
+    <None Remove="Service\IComercioService.cs~RF4b9bb96.TMP" />
+    <None Remove="Service\IComercioService.cs~RFf999f3f.TMP" />
+    <None Remove="Service\IComercioService.cs~RFf9acb1d.TMP" />
+    <None Remove="Service\IConfiguracionComercio.cs~RFf5c92b5.TMP" />
+    <None Remove="Service\IReporteMensualService.cs~RFfb7590d.TMP" />
+    <None Remove="Service\ISinpeService.cs~RF10212ff5.TMP" />
+    <None Remove="Views\Account\Registrar.cshtml~RF1063af17.TMP" />
+    <None Remove="Views\Comercios\Eliminar.cshtml~RF92728a2.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.10" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.10" />
+    <PackageReference Include="Microsoft.EntityframeworkCore.SqlServer" Version="8.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.15.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.15.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Migrations\" />
+  </ItemGroup>
+
+</Project>
